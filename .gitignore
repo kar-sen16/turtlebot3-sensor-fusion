@@ -1,0 +1,3 @@
+frames/
+*.npy
+__pycache__/

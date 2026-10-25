@@ -1,0 +1,1 @@
+t,odom_x,odom_y,odom_yaw,lidar_left,lidar_front,lidar_right,d435_left,d435_front,d435_right,gt_lidar_left,gt_lidar_front,gt_lidar_right,gt_d435_left,gt_d435_front,gt_d435_right,us_left_raw,us_left_filt,us_right_raw,us_right_filt,gt_us_left,gt_us_right,nearest,obstacle

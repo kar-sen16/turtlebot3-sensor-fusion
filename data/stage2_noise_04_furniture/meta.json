@@ -1,0 +1,56 @@
+{
+  "run": "stage2_noise_04_furniture",
+  "rate_hz": 10.0,
+  "ground_truth": true,
+  "lidar": {
+    "angle_min": 0.0,
+    "angle_increment": 0.017453202977776527,
+    "count": 360,
+    "range_min": 0.15000000596046448,
+    "range_max": 12.0
+  },
+  "d435_scan": {
+    "angle_min": -0.7591999769210815,
+    "angle_increment": 0.008726646192371845,
+    "count": 174,
+    "range_min": 0.20000000298023224,
+    "range_max": 10.0
+  },
+  "ultrasonic": {
+    "field_of_view_rad": 0.26,
+    "range_min": 0.02,
+    "range_max": 4.0
+  },
+  "mounts": {
+    "lidar": {
+      "frame": "base_scan",
+      "x": -0.064,
+      "y": 0.0,
+      "z": 0.132,
+      "yaw_deg": 0.0
+    },
+    "d435": {
+      "frame": "d435_link",
+      "x": 0.08,
+      "y": 0.0,
+      "z": 0.11,
+      "yaw_deg": 0.0
+    },
+    "ultrasonic_left": {
+      "frame": "ultrasonic_left_link",
+      "x": 0.08,
+      "y": 0.1,
+      "z": 0.07,
+      "yaw_deg": 20.05
+    },
+    "ultrasonic_right": {
+      "frame": "ultrasonic_right_link",
+      "x": 0.08,
+      "y": -0.1,
+      "z": 0.07,
+      "yaw_deg": -20.05
+    }
+  },
+  "angle_convention": "0 = straight ahead, + = left (counter-clockwise), radians",
+  "gt_pose_frame": "world (Gazebo); odom_* starts at 0,0 at the spawn point"
+}
